@@ -45,7 +45,7 @@ const ServiceLists = [
 ];
 
   return (
-    <div className="flex flex-col gap-4 lg:flex-row" id="services">
+    <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4 lg:grid-cols-3" id="services">
       {ServiceLists.map((service) => {
         return (
           <div className="bg-light p-4 rounded-lg flex flex-col items-center gap-3 text-center transition duration-300 hover:shadow-2xl" key={service.id} data-aos="fade-right">

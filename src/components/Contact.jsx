@@ -27,7 +27,7 @@ const Contact = () => {
       id="contact-us"
     >
       <div className="w-full lg:w-full">
-        <img src={Img} alt="" className="w-full object-cover rounded-lg" />
+        <img src={Img} alt="" className="w-full h-[420px] object-cover rounded-lg" />
       </div>
       <div className="flex flex-col gap-3 lg:w-[80%]" data-aos="fade-left">
         <h3 className="text-4xl font-bold">Contact Us</h3>
