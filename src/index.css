@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer components{
+    .btn-primary{
+        @apply px-5 py-2 text-white bg-primary text-lg font-medium rounded-full transition duration-300  w-fit cursor-pointer hover:bg-secondary
+    }
+    .btn-secondary{
+        @apply px-5 py-2 text-white bg-transparent border border-primary text-lg font-medium rounded-full transition duration-300  w-fit cursor-pointer hover:bg-secondary hover:text-white hover:border-black
+    }
+    .btn-tertiary{
+        @apply px-5 py-1 border border-black font-medium rounded-full  w-fit
+    }
+}
+
+@theme {
+    --color-grey: #808080;
+    --color-light: #ececec;
+    --color-bg: #14003e;
+    --color-primary: #c71a57;
+    --color-secondary: #000;
+    --color-faint: #b79b3729;
+    --color-faintbtn: #fce4e4d9;
+}
+
+
+body{
+  overflow-x: hidden;
+  /* background: #fce4e4d9; */
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.overlay::after{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
